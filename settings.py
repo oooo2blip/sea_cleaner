@@ -1,0 +1,51 @@
+import pygame
+
+# Screen
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+FPS = 60
+TITLE = "深海清道夫"
+
+# Colors
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+DARK_BLUE = (10, 20, 50)
+DEEP_BLUE = (15, 30, 70)
+OCEAN_BLUE = (20, 60, 120)
+LIGHT_BLUE = (100, 180, 255)
+CYAN = (0, 220, 220)
+YELLOW = (255, 220, 50)
+GREEN = (50, 220, 80)
+RED = (220, 50, 50)
+ORANGE = (255, 150, 30)
+PURPLE = (180, 80, 220)
+PINK = (255, 120, 180)
+GRAY = (120, 120, 120)
+DARK_GRAY = (60, 60, 60)
+SAND = (180, 160, 100)
+
+# Player
+PLAYER_SPEED = 5
+PLAYER_WIDTH = 50
+PLAYER_HEIGHT = 30
+MAX_HEALTH = 5
+INVINCIBLE_DURATION = 90  # frames
+
+# Garbage
+GARBAGE_BASE_SPEED = 2
+GARBAGE_SPAWN_INTERVAL = 60  # frames
+GARBAGE_SCORE = 10
+
+# Obstacles
+OBSTACLE_BASE_SPEED = 2.5
+OBSTACLE_SPAWN_INTERVAL = 90  # frames
+OBSTACLE_DAMAGE = 1
+
+# Difficulty
+DIFFICULTY_INTERVAL = 300  # score points between difficulty increases
+SPEED_INCREASE = 0.3
+SPAWN_DECREASE = 5  # frames less between spawns (min capped)
+MIN_SPAWN_INTERVAL = 20
+
+# Particles
+BUBBLE_COUNT = 15
